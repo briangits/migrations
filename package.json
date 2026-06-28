@@ -1,19 +1,20 @@
 {
-    "name": "@briangits/nodestrap",
+    "name": "@briangits/migrations",
     "version": "0.0.1",
-    "description": "Node.js library template",
+    "description": "Database migrations manager",
     "author": "Gits (https://github.com/briangits)",
     "license": "Apache-2.0",
     "keywords": [
-        "template"
+        "migrations",
+        "database"
     ],
-    "homepage": "https://github.com/briangits/nodestrap#readme",
+    "homepage": "https://github.com/briangits/migrations#readme",
     "bugs": {
-        "url": "https://github.com/briangits/nodestrap/issues"
+        "url": "https://github.com/briangits/migrations/issues"
     },
     "repository": {
         "type": "git",
-        "url": "git+https://github.com/briangits/nodestrap.git"
+        "url": "git+https://github.com/briangits/migrations.git"
     },
     "type": "module",
     "main": "./dist/index.js",

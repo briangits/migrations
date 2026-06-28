@@ -1,3 +1,3 @@
-# nodestrap
+# migrations
 
-Node.js library template 
+Database migrations manager.
