@@ -37,6 +37,9 @@
         "lint": "prettier --check '**/*' --ignore-path .gitignore --ignore-unknown",
         "format": "prettier --write '**/*' --ignore-path .gitignore --ignore-unknown",
         "build": "tsdown -c tsdown.config.ts",
+        "test": "vitest run",
+        "test:watch": "vitest",
+        "test:ui": "vitest --ui",
         "prepublishOnly": "pnpm run lint && pnpm run build"
     },
     "devEngines": {
@@ -46,11 +49,18 @@
             "onFail": "download"
         }
     },
+    "dependencies": {
+        "commander": "^15.0.0",
+        "pg": "^8.22.0"
+    },
     "devDependencies": {
         "@types/node": "^25.9.3",
+        "@types/pg": "^8.20.0",
+        "@vitest/ui": "^4.1.9",
         "prettier": "^3.8.4",
         "prettier-plugin-organize-imports": "^4.3.0",
-        "tsdown": "^0.22.3"
+        "tsdown": "^0.22.3",
+        "vitest": "^4.1.9"
     },
     "prettier": {
         "printWidth": 100,
