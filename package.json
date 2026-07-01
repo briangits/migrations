@@ -19,6 +19,9 @@
     "type": "module",
     "main": "./dist/index.js",
     "types": "./dist/index.d.ts",
+    "bin": {
+        "migrations": "./dist/cmd/index.mjs"
+    },
     "exports": {
         ".": {
             "types": "./dist/index.d.ts",
